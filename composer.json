@@ -1,0 +1,14 @@
+{
+    "name": "kharicore/kharicore",
+    "description": "KhariCore - New generation of Enterprise PHP Framework for financial institution",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "KhariCore\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1"
+    }
+}
